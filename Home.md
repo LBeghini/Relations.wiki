@@ -5,7 +5,7 @@ _____
 
 # System Specifications
 
-These specifications was given from the teacher of the Discrete Mathematics class. It was originally written in portuguese. This is an open translation.
+>These specifications was given from the teacher of the Discrete Mathematics class. It was originally written in portuguese. This is an open translation.
 
 ## Question 1:
 
