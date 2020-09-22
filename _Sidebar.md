@@ -3,23 +3,16 @@
    * [System Specifications][sys]
        * [Question 1][q1]
        * [Question 2][q2]
-
-
 * [Technologies][tech]
   * [Language][lang]
   * [IDE][ide]
-
-
 * [Setup][set]
   * [File Structure][file]
    * [Formatting `set.txt`][formt]
-
-
 * [How to Use][how]
   * [Operation Strings][opstr]
     * [Basic Relations][brel]
     * [Compound Relations][crel]
-
   * [Relations][rel]
     * [Greather than][gt]
     * [Less than][lt]
