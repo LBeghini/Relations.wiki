@@ -1,8 +1,8 @@
 # -> Relations <-
 * [Home][home]
    * [System Specifications][sys]
-       *[Question 1][q1]
-       *[Question 2][q2]
+       * [Question 1][q1]
+       * [Question 2][q2]
 
 
 * [Technologies][tech]
