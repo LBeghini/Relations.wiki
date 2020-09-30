@@ -1,6 +1,6 @@
 ## File Structure
 
-As this is a program based on [Algebra of Sets](https://github.com/LBeghini/Algebra-of-Sets), it also reads the input from a external file. When the program starts, it will search for a file called ```set.txt```, that have to be with the executable code, or in the folder before. The file structure should be one of these that follows:
+As this is a program based on [Algebra of Sets](https://github.com/LBeghini/Algebra-of-Sets), it also reads the input from a external file. The program will search for a file called ```set.txt```, that have to be with the executable code, or in the folder before. The file structure should be one of these that follows:
 
 ```
 project
