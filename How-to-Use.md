@@ -193,7 +193,7 @@ R: A -> B
 <a1,b1>,<a1,b2>,<a2,b3>
 Injective: true
 ```
->Every element of B appears in the ordered pairs.
+>Every element of B appears in the ordered pairs once.
 
 ## Total
 A relation is Total if the domain is equal to the A original set, if every element of A appears in the resulted `x` of `<x, y>` ordered pairs.
@@ -222,35 +222,35 @@ Surjective: true
 > Every element of B appears in the image of the relation.
 
 ## Monomorphism
-A relation is a Monomorphism if it is Total and Surjective.
+A relation is a Monomorphism if it is Total and Injective.
 
 ### Example:
-Given Sets `A = {a1, a2, a3}` and `B = {b1, b2, b3}`
+Given Sets `A = {a1, a2}` and `B = {b1, b2, b3}`
 ```
 R: A -> B
-<a1,b1>,<a1,b2>,<a2,b2>,<a2,b3>,<a3,b3>
+<a1,b1>,<a2,b2>,<a2,b3>
 Domain: {a1, a2, a3}
 Image: {b1, b2, b3}
 Functional: false
-Injective: false
+Injective: true
 Total: true
 Surjective: true
 Monomorphism
 ```
 ## Epimorphism
-A relation is a Epimorphism  if it is Functional and injective.
+A relation is a Epimorphism  if it is Functional and surjective.
 
 ### Example:
-Given Sets `A = {a1, a2, a3}` and `B = {b1, b2, b3}`
+Given Sets `A = {a1, a2, a3}` and `B = {b1, b2}`
 ```
 R: A -> B
-<a1,b1>,<a2,b2>
+<a1,b1>,<a2,b2>, <a3, b2>
 Domain: {a1, a2}
 Image: {b1, b2}
 Functional: true
-Injective: true
-Total: false
-Surjective: false
+Injective: false
+Total: true
+Surjective: true
 Epimorphism
 ```
 
